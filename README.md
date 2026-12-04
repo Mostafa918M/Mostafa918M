@@ -33,6 +33,6 @@
 ### GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Mostafa918M&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4433FB&icon_color=4433FB&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mostafa918M&layout=compact&hide_border=true&bg_color=0D1117&title_color=4433FB&text_color=C9D1D9" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Mostafa918M&show_icons=true&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=4433FB&icon_color=4433FB&text_color=C9D1D9" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mostafa918M&layout=compact&hide_border=true&bg_color=0D1117&title_color=4433FB&text_color=C9D1D9" alt="Top languages" />
 </p>
