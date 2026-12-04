@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mostafa Mahmoud
 
-<!--
-**Mostafa918M/Mostafa918M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer and Founder of Frameic, where we build HR, CRM and Finance systems for businesses.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Full-stack developer, MEAN stack (MongoDB, Express, Angular, Node.js)
+- Founder at Frameic, building HR, CRM and Finance products
+- Built software solutions for real estate (PRENET at FairDirection) and freelance projects, including a GMS system for SOCAN (Canada)
+
+## Tech
+
+TypeScript | JavaScript | Angular | Node.js | Express | MongoDB | HTML/CSS
+
+## Featured projects
+
+- [CureLink-Backend](https://github.com/Mostafa918M/CureLink-Backend): Express.js REST API
+- [inspic](https://github.com/Mostafa918M/inspic): full-stack web app, [live demo](https://inspic-six.vercel.app)
+- [Student-Dashboard](https://github.com/Mostafa918M/Student-Dashboard): Angular 20 (component communication, content projection)
+- [node-blog](https://github.com/Mostafa918M/node-blog): Node.js blog platform
