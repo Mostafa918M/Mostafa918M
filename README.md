@@ -1,7 +1,7 @@
 <h1 align="center">Mostafa Mahmoud</h1>
 
 <p align="center">
-  <b>Software Engineer</b> &nbsp;|&nbsp; MEAN Stack &nbsp;|&nbsp; Founder at Frameic
+  <b>Software Engineer</b> &nbsp;|&nbsp; MEAN Stack &nbsp;|&nbsp; CEO at Frameic
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ### About me
 
-- Founder of **Frameic**, where I design and build HR, CRM and Finance products
+- CEO of **Frameic**, where I design and build HR, CRM and Finance products
 - Full-stack developer working across the MEAN stack (MongoDB, Express, Angular, Node.js)
 - Built software solutions for the real estate field (**PRENET**, FairDirection)
 - Freelance: worked on the **GMS system for SOCAN** (Canada) and built websites for clients
